@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+anndata
+gudhi
+matplotlib
+networkx
+notebook
+scanpy
+squidpy
+cmcrameri
+scikit-learn
+torch
+torch-geometric

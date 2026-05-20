@@ -1,0 +1,45 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Runtime outputs
+workspace/*
+!workspace/.gitkeep
+
+# Logs
+*.log
+
+# Docker image archive
+*.tar
+
+# Large binary files (available in the Docker image or download separately)
+example_data/peakData.rds
+*.npy
+*.pth
+*.egg
+*.whl
+*.npz
+dist/
+build/
+
+# Environment history
+env/.environment.history.yml

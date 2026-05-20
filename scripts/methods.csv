@@ -1,0 +1,31 @@
+methods,script,default_parameters
+Banksy,Banksy_rpy2.py, --lambda 0.8 --k_geom 15 --n_clusters 10
+CCST,CCST_run.py, --Dim_PCA 200 --lambda_I 0.3 --k_neighbors 20 --n_clusters 10
+conST,ConST.py, --cell_feat_dim 300 --k 10 --n_clusters 10
+dcDeepMSI,dcDeepMSI.py, --stepsize_tv 1 --mode spat-contig --n_clusters 10
+DeepST,DeepST.py, --k_neighbors 15 --pca_n_comps 200 --n_clusters 10
+DRSC,DRSC_rpy2.py, --n_clusters 10
+eLIMS,eLIMS.py, --n_chunks 5 --n_clusters 10
+pca_GMM,GMM_pca.py, --n_clusters 10 --n_components 30
+pca_HC,HC_pca.py, --n_clusters 10 --n_components 30
+pca_Kmeans,Kmeans_pca.py, --n_clusters 10 --n_components 30
+pca_Spectral,Spectral_pca.py, --n_clusters 10 --n_components 30 --n_neighbors 10
+tsne_GMM,GMM_tsne.py, --n_clusters 10 --n_components 30
+tsne_HC,HC_tsne.py, --n_clusters 10 --n_components 30
+tsne_Kmeans,Kmeans_tsne.py, --n_clusters 10 --n_components 30
+tsne_Spectral,Spectral_tsne.py, --n_clusters 10 --n_components 30 --n_neighbors 10
+umap_GMM,GMM_umap.py, --n_clusters 10 --n_components 30
+umap_HC,HC_umap.py, --n_clusters 10 --n_components 30
+umap_Kmeans,Kmeans_umap.py, --n_clusters 10 --n_components 30
+umap_Spectral,Spectral_umap.py, --n_clusters 10 --n_components 30 --n_neighbors 10
+GraphST,GraphST_run.py, --n_neighbors 5 --n_clusters 10
+isegMSI,isegMSI.py, --stepsize_sim 1 --stepsize_con 1 --n_clusters 10
+Leiden,Leiden.py, --n_clusters 10 --n_pcs 50 --n_neighbors 15
+Louvain,Louvain.py, --n_clusters 10 --n_pcs 50 --n_neighbors 15
+sagMSI,sagMSI.py, --n_clusters 20 --sim_threshold 0.84
+SCAN-IT,SCAN-IT.py, --knn_n_neighbors 15 --Dim_PCA 300 --n_clusters 10
+SEDR,SEDR_run.py, --k 20 --cell_feat_dim 200 --n_clusters 10
+SpaceFlow,SpaceFlow.py, --spatial_regularization_strength 1 --n_neighbors 10 --n_clusters 10
+SpaGCN,SpaGCN_run.py, --n_clusters 10 --p 0.5
+SSC,SSC_rpy2.py, --r 2 --s 2 --n_clusters 10
+STAGATE,STAGATE.py, --k_cutoff 20 --n_clusters 10

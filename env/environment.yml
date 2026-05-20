@@ -1,0 +1,39 @@
+name: SMC
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - setuptools=79.0.1
+  - libgcc
+  - libcurl
+  - libxml2
+  - libzlib
+  - mkl
+  - hdf5
+  - libcblas
+  - krb5
+  - libffi
+  - libstdcxx
+  - mkl-service
+  - liblapack
+  - libgomp
+  - libblas
+  - _openmp_mutex
+  - openssl
+  - colorama
+  - tqdm
+  - pycparser
+  - pip
+  - packaging
+  - wheel
+  - numba=0.61.2
+  - numexpr=2.8.7
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - h5py=3.13.0
+  - zarr=2.18.3
+  - numcodecs=0.13.1
+  - matplotlib=3.10.1
+  - seaborn=0.13.2
+  - plotly=6.2.0
