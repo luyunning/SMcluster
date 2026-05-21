@@ -67,7 +67,7 @@ Each Python script in `scripts/` follows a convention:
 
 ### Docker image
 
-Based on `continuumio/miniconda3`, adds R via apt, creates a conda env from `env/environment.yml` (Python 3.10 + scientific stack), installs PyTorch/PyG ecosystem via pip, then installs R packages from CRAN. The Banksy R package is installed from a local source in `tmp/Banksy`.
+Based on `continuumio/miniconda3`, adds R via apt, creates a conda env from `env/environment.yml` (Python 3.10 + scientific stack), installs PyTorch/PyG ecosystem via pip, then installs R packages from CRAN. The Banksy R package is installed from a local source in `scripts/Banksy`.
 
 ### Global constants (edit for deployment)
 

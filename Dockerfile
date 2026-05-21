@@ -70,8 +70,8 @@ COPY env/install.R /app/env/install.R
 RUN Rscript /app/env/install.R
 
 RUN R -e "if (!requireNamespace('remotes', quietly = TRUE)) install.packages('remotes', repos='https://cloud.r-project.org')"
-COPY tmp/Banksy /tmp/Banksy
-RUN R -e "remotes::install_local('/tmp/Banksy')"
+COPY scripts/Banksy /app/scripts/Banksy
+RUN R -e "remotes::install_local('/app/scripts/Banksy')"
 RUN R -e "if (!requireNamespace('callr', quietly = TRUE)) install.packages('callr', repos='https://cloud.r-project.org')"
 RUN R -e "if (!requireNamespace('aricode', quietly = TRUE)) install.packages('aricode', repos='https://cloud.r-project.org')"
 COPY scripts/ /app/scripts/

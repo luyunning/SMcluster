@@ -34,7 +34,7 @@ docker compose up -d
 ├── ui/                    # R UI modules
 ├── scripts/               # Python clustering scripts + methods.csv registry
 ├── env/                   # Conda environment + pip/R package lists
-├── tmp/Banksy/            # Banksy R package source
+├── scripts/Banksy/        # Banksy R package source
 └── example_data/          # Example MSI datasets
 ```
 
