@@ -30,10 +30,9 @@ docker compose up -d
 ├── docker-compose.yml     # Deployment config
 ├── server/                # R server modules (Upload, Preprocessing, Clustering, Evaluation)
 ├── ui/                    # R UI modules
-├── scripts/               # Python clustering scripts + methods.csv registry
+├── scripts/               # Python clustering scripts, methods.csv, Banksy R package
 ├── env/                   # Conda environment + pip/R package lists
-├── scripts/Banksy/        # Banksy R package source
-└── example_data/          # Example MSI datasets
+└── example_data/          # Example MSI data
 ```
 
 ## Workflow
