@@ -7,8 +7,18 @@ An interactive [Shiny](https://shiny.posit.co/) dashboard for benchmarking spati
 
 ## Quick start (Docker)
 
+### Option 1: Pull the pre-built image
+
 ```bash
-docker build -t smcluster .
+docker pull luyunning/smcluster:latest
+docker compose up -d
+# Open http://localhost:3838
+```
+
+### Option 2: Build locally
+
+```bash
+docker build -t luyunning/smcluster:latest .
 docker compose up -d
 # Open http://localhost:3838
 ```
@@ -37,7 +47,4 @@ docker compose up -d
 
 ## Example data
 
-The file `example_data/peakData.rds` (~150 MB) is excluded from the repository due to GitHub file size limits. To use the example data feature, either:
-
-- Build from the full Docker image (`SMCluster_0407.tar`)
-- Download the example data separately from the [platform](https://metax.genomics.cn/app/smcluster)
+The file `example_data/peakData.rds` (~8 MB) is included in the repository as a small demo dataset. Load it from the Upload tab by clicking "Use example data".

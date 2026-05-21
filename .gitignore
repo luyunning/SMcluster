@@ -32,7 +32,6 @@ workspace/*
 *.tar
 
 # Large binary files (available in the Docker image or download separately)
-example_data/peakData.rds
 *.npy
 *.pth
 *.egg
