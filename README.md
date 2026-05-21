@@ -10,15 +10,13 @@ An interactive [Shiny](https://shiny.posit.co/) dashboard for benchmarking spati
 ### Option 1: Pull the pre-built image
 
 ```bash
-docker pull luyunning/smcluster:latest
-docker compose up -d
+docker run -d --name SMCluster -p 3838:3838 --restart unless-stopped luyunning/smcluster:latest
 # Open http://localhost:3838
 ```
 
 ### Option 2: Build locally
 
 ```bash
-docker build -t luyunning/smcluster:latest .
 docker compose up -d
 # Open http://localhost:3838
 ```

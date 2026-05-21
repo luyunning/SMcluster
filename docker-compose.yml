@@ -1,10 +1,8 @@
 services:
   smc_app:
-    image: luyunning/smcluster:latest
-    # Use the following instead to build locally:
-    # build:
-    #   context: .
-    #   dockerfile: Dockerfile
+    build:
+      context: .
+      dockerfile: Dockerfile
     container_name: SMCluster
     working_dir: /app
     ports:
